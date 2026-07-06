@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Image Gallery</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <header>
+
+        <h1>Image Gallery</h1>
+
+        <p>
+            Explore beautiful collections of Nature, City,
+            Animals and Food with smooth animations,
+            category filters and lightbox preview.
+        </p>
+
+    </header>
+
+
+    <!-- ================= FILTER BUTTONS ================= -->
+
+    <section class="filter-buttons">
+
+        <button class="active" data-filter="all">All</button>
+
+        <button data-filter="nature">Nature</button>
+
+        <button data-filter="city">City</button>
+
+        <button data-filter="animals">Animals</button>
+
+        <button data-filter="food">Food</button>
+
+    </section>
+
+
+    <!-- ================= GALLERY ================= -->
+
+    <section class="gallery">
+
+        <!-- Nature -->
+
+        <div class="gallery-item nature">
+
+            <img src="https://picsum.photos/id/1015/600/400" alt="Nature">
+
+            <div class="overlay">
+
+                <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-item nature">
+
+            <img src="https://picsum.photos/id/1016/600/400" alt="Nature">
+
+            <div class="overlay">
+
+                <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+            </div>
+
+        </div>
+
+
+        <!-- City -->
+
+        <div class="gallery-item city">
+
+            <img src="https://picsum.photos/id/1011/600/400" alt="City">
+
+            <div class="overlay">
+
+                <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-item city">
+
+            <img src="https://picsum.photos/id/1031/600/400" alt="City">
+
+            <div class="overlay">
+
+                <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+            </div>
+
+        </div>
+
+
+        <!-- Animals -->
+
+        <div class="gallery-item animals">
+
+            <img src="https://picsum.photos/id/1025/600/400" alt="Animals">
+
+            <div class="overlay">
+
+                <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-item animals">
+
+            <img src="https://picsum.photos/id/237/600/400" alt="Animals">
+
+            <div class="overlay">
+
+                <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+            </div>
+
+        </div>
+
+
+        <!-- Food -->
+
+        <div class="gallery-item food">
+
+            <img src="https://picsum.photos/id/1080/600/400" alt="Food">
+
+            <div class="overlay">
+
+                <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-item food">
+
+            <img src="https://picsum.photos/id/292/600/400" alt="Food">
+
+            <div class="overlay">
+
+                <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= LIGHTBOX ================= -->
+
+    <div class="lightbox">
+
+        <span class="close">&times;</span>
+
+        <button class="prev">
+            <i class="fa-solid fa-angle-left"></i>
+        </button>
+
+        <img class="lightbox-img">
+
+        <button class="next">
+            <i class="fa-solid fa-angle-right"></i>
+        </button>
+
+    </div>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            Designed with ❤️ using HTML, CSS & JavaScript
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
